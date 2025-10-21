@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #f0f8ff, #b3e5fc);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+    max-width: 800px;
+    width: 100%;
+    border: 2px solid gray;
+}
+
+h1 {
+    color: darkslategray;
+}
+
+p {
+    color: darkcyan;
+}
+
+.battlefield {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px auto;
+    width: 80%;
+}
+
+.fighter {
+    text-align: center;
+}
+
+.emoji {
+    font-size: 80px;
+}
+
+.hpBar {
+    width: 150px;
+    height: 20px;
+    background: whitesmoke;
+    border-radius: 10px;
+    margin: 10px auto;
+    overflow: hidden;
+    border: 2px solid darkcyan;
+}
+
+.health {
+    height: 100%;
+    background: lightgreen;
+    width: 100%;
+    transition: width 0.3s;
+}
+
+.controls button {
+    font-size: 18px;
+    margin: 10px;
+    padding: 10px 20px;
+    border: 2px solid darkcyan;
+    background: whitesmoke;
+    color: darkcyan;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out; 
+}
+
+button:hover {
+    background: darkcyan;
+    color: white;
+}
+
+
+button:active {
+    transform: scale(.95);
+}
+
+#message {
+    font-size: 20px;
+    margin-top: 20px;
+    color: darkslategray;
+}

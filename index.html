@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Emoji Fighter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Emoji Fighter vs Bot 🥊</h1>
+            <div class="battlefield">
+                <div class="fighter">
+                    <div class="emoji" id="player">😎</div>
+                    <div class="hpBar">
+                        <div class="health" id="playerHealth"></div>
+                    </div>
+                    <p id="playerHP">HP: 100</p>
+                </div>
+
+                <div class="fighter">
+                    <div class="emoji" id="bot">🤖</div>
+                    <div class="hpBar">
+                        <div class="health" id="botHealth"></div>
+                    </div>
+                    <p id="botHP">HP: 100</p>
+                </div>
+            </div>
+
+        <div class="controls">
+            <button id="kick">🦵 Kick</button>
+            <button id="punch">👊 Punch</button>
+            <button id="poke">👉👁️ Poke Eye</button>
+            <button id="reset">🔁 Reset</button>
+        </div>
+
+        <p id="message">Choose your attack!</p>
+    </div>
+  <script src="func.js"></script>
+</body>
+</html>
